@@ -1,0 +1,9 @@
+{
+  "curated": [
+    {"kind":"scholarship","title":"USEF Youth Grants & Scholarships","url":"https://www.usef.org/learning-center/youth-programs/grants-scholarships","source":"US Equestrian","place":"United States","desc":"Visit the official page to confirm current programs, eligibility, and deadlines."},
+    {"kind":"scholarship","title":"USHJA Grants & Scholarships","url":"https://www.ushja.org/donors-grants/grants-scholarships","source":"USHJA","place":"United States","desc":"Visit the official page for current grant and scholarship information."},
+    {"kind":"scholarship","title":"The Dressage Foundation Youth & Young Adult Grants","url":"https://www.dressagefoundation.org/grants-and-programs/apply/young/overview.html","source":"The Dressage Foundation","place":"United States","desc":"Check the provider's page for current opportunities and requirements."},
+    {"kind":"volunteer","title":"WDAA Youth Programs","url":"https://www.westerndressageassociation.org/youth","source":"Western Dressage Association of America","place":"United States","desc":"Explore youth information and follow the official source for updates."}
+  ],
+  "feeds": []
+}

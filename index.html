@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f4ed">
+  <title>OpenGate — More people in the saddle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" data-page="home"><span class="brand-mark">O</span><span>OpenGate<small>MORE PEOPLE IN THE SADDLE</small></span></a>
+  <nav class="desktop-nav">
+    <button data-page="discover">Discover</button><button data-page="equipment">Equipment</button><button data-page="scholarships">Scholarships</button><button data-page="shop">Shop</button><button data-page="sources">Sources</button><button data-page="community">Community</button>
+  </nav>
+  <div class="top-actions"><button class="text-btn" id="loginBtn">Sign in</button><button class="solid-btn" id="joinBtn">Join OpenGate</button><button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button></div>
+</header>
+<main id="app">
+  <section class="hero" id="homePage">
+    <div class="hero-copy">
+      <p class="eyebrow">A more open world of horses</p>
+      <h1>Everyone deserves<br><em>a chance to ride.</em></h1>
+      <p class="hero-lede">Find affordable lessons, discover equipment that’s ready for a second home, and connect with people opening doors to the equestrian world.</p>
+      <div class="hero-actions"><button class="solid-btn" data-page="discover">Explore opportunities <span>↗</span></button><button class="outline-btn" data-page="give">I want to give back</button></div>
+      <div class="hero-note"><span class="tiny-seal">✳</span> Access, community, and a little more room in the saddle.</div>
+    </div>
+    <div class="hero-image"><div class="image-caption"><span>THE OPEN GATE PROJECT</span><b>Make room for one more.</b></div></div>
+  </section>
+  <section class="impact-strip"><div><strong>01</strong><span>Find a way in</span></div><div><strong>02</strong><span>Share what you can</span></div><div><strong>03</strong><span>Grow the community</span></div></section>
+  <section class="section intro-section"><div><p class="eyebrow">A place to begin</p><h2>There’s more than<br>one way into the ring.</h2></div><p class="intro-text">Maybe you’re looking for your first lesson. Maybe you’ve outgrown a pair of boots. Maybe your barn has room to welcome a new rider. OpenGate brings those possibilities together.</p></section>
+  <section class="feature-grid">
+    <article class="feature-card feature-dark"><span class="feature-number">01 / DISCOVER</span><div><h3>Find your<br>first ride.</h3><p>Explore barns, beginner-friendly lessons, and accessible riding opportunities.</p><button class="light-link" data-page="discover">Find opportunities ↗</button></div></article>
+    <article class="feature-card feature-sand"><span class="feature-number">02 / PASS IT ON</span><div><h3>Good gear<br>gets another life.</h3><p>Browse donated and low-cost equipment from the equestrian community.</p><button class="dark-link" data-page="equipment">Explore equipment ↗</button></div></article>
+    <article class="feature-card feature-photo"><span class="feature-number">03 / SUPPORT</span><div><h3>A little help<br>goes a long way.</h3><p>Find scholarship programs and financial assistance opportunities.</p><button class="light-link" data-page="scholarships">View scholarships ↗</button></div></article>
+  </section>
+  <section class="section latest-section"><div class="section-heading"><div><p class="eyebrow">From the community</p><h2>Open doors, close to home.</h2></div><button class="outline-btn" data-page="discover">See all opportunities ↗</button></div><div class="listing-grid" id="homeListings"></div></section>
+  <section class="closing-cta"><p class="eyebrow">A community effort</p><h2>One small opening<br>can change everything.</h2><button class="cream-btn" data-page="give">Be part of it ↗</button></section>
+</section>
+
+<section class="page section hidden" id="discoverPage"><div class="page-head"><p class="eyebrow">Find your way in</p><h1>Discover opportunities.</h1><p>Explore accessible lessons, welcoming barns, and ways to get started.</p></div><div class="filters"><input id="discoverSearch" placeholder="Search by name, city, or keyword"><select id="typeFilter"><option value="all">All opportunities</option><option value="lesson">Affordable lessons</option><option value="barn">Welcoming barns</option><option value="volunteer">Volunteer</option></select></div><div class="listing-grid" id="discoverListings"></div></section>
+
+<section class="page section hidden" id="equipmentPage"><div class="page-head"><p class="eyebrow">Pass it on</p><h1>Good gear, second chapters.</h1><p>Find donated and affordable riding essentials—or list something that could help another rider.</p><button class="solid-btn" data-action="new-equipment">List equipment +</button></div><div class="filters"><input id="equipmentSearch" placeholder="Search boots, breeches, helmets…"><select id="equipmentFilter"><option value="all">All equipment</option><option>Free</option><option>Low cost</option><option>Donation</option></select></div><div class="listing-grid" id="equipmentListings"></div></section>
+
+<section class="page section hidden" id="shopPage"><div class="page-head"><p class="eyebrow">The OpenGate edit</p><h1>Equestrian apparel & essentials.</h1><p>Discover products from external retailers and independent equestrian businesses. OpenGate does not sell or fulfil these products.</p></div><div class="notice">External shop links take you to the original retailer. Prices, stock, shipping, returns, and seller policies are controlled by that retailer. OpenGate does not endorse a product unless explicitly stated.</div><div class="filters"><input id="shopSearch" placeholder="Search apparel, boots, accessories…"><select id="shopFilter"><option value="all">All products</option><option value="apparel">Apparel</option><option value="equipment">Equipment</option></select></div><div class="listing-grid" id="shopListings"></div><div class="source-panel"><p class="eyebrow">External shopping sources</p><h2>Shop directly with the original seller.</h2><p>Retailer integrations can be added through approved product feeds or APIs. Until then, this section displays only product records that have been deliberately added and linked to their original seller.</p></div></section>
+
+<section class="page section hidden" id="scholarshipsPage"><div class="page-head"><p class="eyebrow">A little support</p><h1>Scholarships & assistance.</h1><p>Explore programs that can help make riding more accessible. Always confirm eligibility and details with the provider.</p><button class="solid-btn" data-action="new-scholarship">Share an opportunity +</button></div><div class="notice">OpenGate listings are community-submitted. Scholarship availability, eligibility, and deadlines must be confirmed directly with each provider.</div><div class="listing-grid" id="scholarshipListings"></div></section>
+
+<section class="page section hidden" id="sourcesPage"><div class="page-head"><p class="eyebrow">Where listings come from</p><h1>External sources.</h1><p>OpenGate brings useful links together while keeping the original organization or seller clearly identified.</p></div><div class="notice">OpenGate cannot automatically access every website. We use authorized APIs, RSS/JSON feeds, partner feeds, and manually reviewed links. We do not copy protected listings or bypass access restrictions.</div><div id="sourceListings" class="source-list"></div></section>
+
+<section class="page section hidden" id="communityPage"><div class="page-head"><p class="eyebrow">Better together</p><h1>Meet the community.</h1><p>Connect with riders, barns, donors, and organizations working to open doors.</p></div><div class="community-layout"><div class="community-main"><h2>Community board</h2><div id="communityPosts"></div><button class="solid-btn" data-action="new-post">Share an update +</button></div><aside class="community-aside"><p class="eyebrow">Our shared promise</p><h3>Lead with kindness.</h3><p>Be welcoming. Be honest about listings. Respect privacy. Keep safety at the center of every interaction.</p><button class="outline-btn" data-page="safety">Community guidelines</button></aside></div></section>
+
+<section class="page section hidden" id="givePage"><div class="page-head"><p class="eyebrow">Make room for one more</p><h1>There are many ways to give.</h1><p>OpenGate grows when people share what they have: time, equipment, space, knowledge, or an opportunity.</p></div><div class="give-grid"><button class="give-card" data-action="new-equipment"><span>01</span><h3>Donate equipment</h3><p>Give riding gear a useful second life.</p><b>Start a listing ↗</b></button><button class="give-card" data-action="new-opportunity"><span>02</span><h3>Welcome a rider</h3><p>Share an affordable lesson or beginner program.</p><b>Share an opportunity ↗</b></button><button class="give-card" data-action="new-scholarship"><span>03</span><h3>Offer support</h3><p>Tell the community about financial assistance.</p><b>Share a program ↗</b></button><button class="give-card" data-action="new-post"><span>04</span><h3>Volunteer your time</h3><p>Help a local organization or community effort.</p><b>Post an update ↗</b></button></div></section>
+
+<section class="page section hidden" id="safetyPage"><div class="page-head"><p class="eyebrow">Community care</p><h1>Keep the gate open—and safe.</h1><p>OpenGate is a discovery and community platform, not a substitute for checking providers, facilities, equipment, or arrangements yourself.</p></div><div class="guideline-list"><article><b>01</b><div><h3>Verify before you visit.</h3><p>Contact barns directly, visit with a trusted adult, and confirm instructor qualifications, insurance, facility rules, and lesson details.</p></div></article><article><b>02</b><div><h3>Put safety first.</h3><p>Do not use donated helmets unless their history and condition can be reliably established. A properly fitted, certified riding helmet is essential.</p></div></article><article><b>03</b><div><h3>Protect personal information.</h3><p>Keep home addresses, private contact details, financial information, and personal documents off public listings.</p></div></article><article><b>04</b><div><h3>Meet responsibly.</h3><p>Minors should involve a parent or trusted adult in communications, visits, exchanges, and applications. Do not meet strangers alone.</p></div></article><article><b>05</b><div><h3>Report concerns.</h3><p>Use the report option on a listing or post. Moderators should review suspicious, misleading, unsafe, or inappropriate content.</p></div></article></div></section>
+
+<section class="page section hidden" id="dashboardPage"><div class="page-head"><p class="eyebrow">Your OpenGate</p><h1>Welcome to your space.</h1><p>Manage your saved opportunities and contributions.</p></div><div class="dashboard-grid"><div class="dashboard-panel"><h2>Saved opportunities</h2><div id="savedItems"></div></div><div class="dashboard-panel"><h2>Your contributions</h2><div id="myItems"></div></div></div></section>
+
+<section class="page section hidden" id="adminPage"><div class="page-head"><p class="eyebrow">OpenGate stewardship</p><h1>Moderation desk.</h1><p>Review community submissions before they appear publicly. Demo admin access is available only in this local prototype.</p></div><div class="admin-stats" id="adminStats"></div><div id="pendingItems"></div></section>
+</main>
+<footer><a class="brand" href="#" data-page="home"><span class="brand-mark">O</span><span>OpenGate<small>MORE PEOPLE IN THE SADDLE</small></span></a><div>Access grows when we open the gate together.</div><div class="footer-links"><button data-page="safety">Safety</button><button data-page="give">Get involved</button><button data-page="admin">Moderation</button></div></footer>
+<div class="toast" id="toast" role="status"></div>
+<div class="modal-backdrop hidden" id="modalBackdrop"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div id="modalContent"></div></section></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="app.js"></script>
+</body></html>
